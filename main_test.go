@@ -156,6 +156,8 @@ func TestPrintHelpDoesNotRequireATerminal(t *testing.T) {
 		"Usage: agent-manager [command]",
 		"Run the interactive manager when no command is given.",
 		"agent-manager serve [--background]",
+		"serve, update, settings, hooks, focus and select need no caller",
+		"--background starts a detached manager on Unix only",
 		"-h, --help",
 		"-v, --version",
 	} {
